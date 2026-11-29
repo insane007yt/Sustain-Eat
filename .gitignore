@@ -1,49 +1,30 @@
-# Package Files (but keep project compiled classes and libs)
-*.war
-*.ear
-*.zip
+# Maven output
+/target/
 
-# Maven
-target/
-pom.xml.tag
-pom.xml.asc
-pom.xml.releaseBackup
-release.properties
-dependency-reduced-pom.xml
+# Local configuration and credentials
+/config.properties
 
-# Gradle
-.gradle/
-build/
-gradle-wrapper.jar
-gradlew
-gradlew.bat
+# Compiled output and downloaded dependencies
+*.class
+*.jar
 
-# IDE
+# IDE and operating system files
 .idea/
 .vscode/
 *.swp
 *.swo
 *~
 .DS_Store
+._*
+__MACOSX/
 
-# Database files
+# Local databases, logs, and temporary files
 *.db
 *.sqlite
 *.sqlite3
 *.log
-
-# System files
-__MACOSX/
-.DS_Store
-._*
-
-# Config with sensitive data (if needed)
-# config.properties
-
-# Temporary files
 *.tmp
 *.temp
 
-# Ignore decompiler outputs and local tools
+# Decompiler output
 decompiled-src/
-foodanalyzer/lib/cfr.jar
